@@ -1,0 +1,10 @@
+Flask
+Flask-SQLAlchemy
+Flask-WTF
+Werkzeug
+pandas
+openpyxl
+gunicorn
+google-cloud-storage
+pytz
+

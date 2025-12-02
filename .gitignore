@@ -1,0 +1,3 @@
+# Ignore database and backups
+db/*.db
+db_backup/*.db
